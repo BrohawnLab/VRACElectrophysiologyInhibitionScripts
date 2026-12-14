@@ -1,0 +1,2 @@
+# VRACElectrophysiologyInhibitionScripts
+Scripts for analyzing VRAC inhibition electrophysiology data
